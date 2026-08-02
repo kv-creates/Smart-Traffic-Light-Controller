@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+dist/
+build/
+*.egg-info/
+*.egg
+
+# YOLO model weights (large binary files)
+*.pt
+*.onnx
+
+# Arduino build artifacts
+*.ino.preprocessed
+*.ino.with_bootloader.bin
+*.ino.partitions.bin
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and captured data
+*.log
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
